@@ -1,10 +1,11 @@
 import cv2, csv
+import sys
 import mediapipe as mp
 from utils import normalize
 
 # Number key dabao -> gesture select. SPACE -> recording on/off. q -> quit
 GESTURES = {'1': 'fist', '2': 'open_palm', '3': 'peace', '4': 'thumbs_up', '5': 'pinch'}
-FILE = 'data.csv'
+FILE = sys.argv[1] if len(sys.argv) > 1 else 'data.csv'
 
 mp_hands = mp.solutions.hands
 mp_draw = mp.solutions.drawing_utils
