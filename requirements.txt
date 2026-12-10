@@ -1,0 +1,6 @@
+mediapipe==0.10.21
+opencv-contrib-python
+numpy<2
+comtypes==1.2.0
+pycaw==20230407
+screen-brightness-control
