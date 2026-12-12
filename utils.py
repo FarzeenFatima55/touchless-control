@@ -45,4 +45,4 @@ def extract_features(vec42):
     for a, b in [(8, 12), (12, 16), (16, 20)]:
         feats.append(np.linalg.norm(p[a] - p[b]) / palm)
 
-    return np.concatenate([p.flatten(), np.array(feats)])
+    return np.array(feats)
